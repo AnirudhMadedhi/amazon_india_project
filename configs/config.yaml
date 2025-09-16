@@ -1,0 +1,14 @@
+# Database connection settings
+database:
+  # Choose: mysql+pymysql or postgresql+psycopg2
+  dialect: "mysql+pymysql"
+  host: "localhost"
+  port: 3306
+  user: "root"
+  password: "password"
+  database: "amazon_analytics"
+
+app:
+  page_title: "Amazon India Analytics (2015–2025)"
+  data_file: "data/amazon_cleaned.csv"
+  products_file: "data/amazon_india_products_catalog.csv"
